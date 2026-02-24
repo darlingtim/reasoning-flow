@@ -35,6 +35,16 @@ source venv/bin/activate
 .\venv\Scripts\activate
 ```
 
+4. Install Dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+5. Verify the environment:
+```bash
+python exercise_0/hello.py
+```
+
 ## 🛠️ Exercises Overview
 **Exercise 1: Logic Puzzle with Explanation**  
 I practiced forcing the model to map out internal logic before arriving at a conclusion. By asking for reasoning   first, the model successfully navigated transitive relationships (e.g., A > B > C) without skipping critical steps.  
