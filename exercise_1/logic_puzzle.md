@@ -12,4 +12,5 @@ Objective: Force the model to "show its work" for a deductive problem.
 4. By combining these (transitive property), we get Alice > Bob > Carol.
 Answer: Carol is the youngest.
 
-Analysis: Adding the instruction to "explain reasoning" prevents the model from jumping to a conclusion. This intermediate step ensures the model maps out the relationships correctly before committing to a result.
+## Analysis  
+Adding the instruction to "explain reasoning" prevents the model from jumping to a conclusion. This intermediate step ensures the model maps out the relationships correctly before committing to a result.  
