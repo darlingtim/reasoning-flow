@@ -4,7 +4,8 @@ Objective: Use specific triggers like "Think step by step" to improve mathematic
  Calculate the factorial of 5.  
  
  ## Prompt Without Chain of Thought
- ("What is the factorial of 5?") 
+ What is the factorial of 5?
+ 
  ## Output without chain of Thought   
  The factorial of 5 is 120. 
 
